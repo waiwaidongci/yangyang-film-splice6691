@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seam-audit"
+version = "1.0.0"
+description = "剪枝树叶子 SRSWOR 抽检、同缝归并与漏判接缝 HT 估计（仅标准库）"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+seam-audit = "seam_audit.cli:main"
+
+[tool.setuptools]
+packages = ["seam_audit"]
